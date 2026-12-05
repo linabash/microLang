@@ -1,0 +1,14 @@
+OPEN=1
+CLOSE=2
+TIME=3
+START=4
+CANCEL=5
+END=6
+WS=7
+UNKNOWN=8
+'o'=1
+'c'=2
+'t'=3
+'s'=4
+'x'=5
+'e'=6
