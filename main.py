@@ -1,6 +1,7 @@
 import sys
 from antlr4 import FileStream, CommonTokenStream, Token
 from MicroLangLexer import MicroLangLexer
+from syntax_analyzer import run_parser 
 
 try:
     stream = FileStream("input.txt", encoding="utf-8") 
@@ -8,14 +9,11 @@ except FileNotFoundError:
     print("File not found. Please make sure file exists in the current directory.")
     sys.exit(1)
 
-def run_parser(tokens):
-    #placeholder for parser function
-    print("parser notconnected yet")
 
  
-lexer = MicroLangLexer(stream)                       # sticker-maker
-tokens = CommonTokenStream(lexer)                    # box
-tokens.fill()                                        # put every sticker in the box
+lexer = MicroLangLexer(stream)                       
+tokens = CommonTokenStream(lexer)                    
+tokens.fill()                                        
 
 has_unknown = False
 count = 0
